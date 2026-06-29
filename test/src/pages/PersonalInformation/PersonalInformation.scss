@@ -1,0 +1,37 @@
+.personal-information {
+  padding: 20px;
+}
+
+.page-title {
+  font-size: 28px !important;
+  font-weight: 700 !important;
+  margin-bottom: 10px !important;
+}
+
+.page-subtitle {
+  color: #6b7280;
+  margin-bottom: 30px !important;
+}
+
+.required-box {
+  margin-top: 25px;
+  padding: 15px;
+  color: #ef4444;
+}
+
+.button-container {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 30px;
+}
+
+.button-container button {
+  background: #0f8c7a;
+  text-transform: none;
+  width: 250px;
+  height: 50px;
+}
+
+.button-container button:hover {
+  background: #0c7466;
+}
