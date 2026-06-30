@@ -1,3 +1,4 @@
+import { LinearProgress } from "@mui/material";
 import "./ProgressCard.scss";
 
 function ProgressCard() {
@@ -7,9 +8,19 @@ function ProgressCard() {
 
       <h2>10% Complete</h2>
 
-      <div className="progress-bar">
-        <div className="progress-fill"></div>
-      </div>
+      <LinearProgress
+        variant="determinate"
+        value={10}
+        sx={{
+          height: 8,
+          borderRadius: 10,
+          marginTop: "15px",
+          marginBottom: "15px",
+          "& .MuiLinearProgress-bar": {
+            backgroundColor: "#0F8C7A",
+          },
+        }}
+      />
 
       <p>Estimated Time: 2-3 Minutes</p>
     </div>

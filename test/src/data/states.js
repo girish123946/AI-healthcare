@@ -1,7 +1,7 @@
 export const states = [
   "Tamil Nadu",
-  "Kerala",
   "Karnataka",
-  "Maharashtra",
+  "Kerala",
   "Telangana",
+  "Andhra Pradesh",
 ];

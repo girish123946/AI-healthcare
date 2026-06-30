@@ -1,34 +1,26 @@
 .progress-card {
+  background: #ffffff;
   border: 1px solid #e5e7eb;
-  border-radius: 12px;
+  border-radius: 16px;
   padding: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
 }
 
 .progress-card h3 {
-  font-size: 14px;
-  margin-bottom: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 12px;
 }
 
 .progress-card h2 {
+  font-size: 24px;
   color: #0f8c7a;
-  margin-bottom: 15px;
-}
-
-.progress-bar {
-  height: 8px;
-  background: #e5e7eb;
-  border-radius: 20px;
-  overflow: hidden;
-}
-
-.progress-fill {
-  width: 10%;
-  height: 100%;
-  background: #0f8c7a;
+  margin-bottom: 10px;
 }
 
 .progress-card p {
-  margin-top: 15px;
-  font-size: 12px;
+  font-size: 13px;
   color: #6b7280;
+  margin-top: 10px;
 }

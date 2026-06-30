@@ -1,24 +1,25 @@
 import { Outlet } from "react-router-dom";
-
-import Sidebar from "../components/Sidebar/Sidebar";
-import ProgressCard from "../components/ProgressCard/ProgressCard";
+import Sidebar from "../../components/Sidebar/Sidebar";
+import ProgressCard from "../../components/ProgressCard/ProgressCard";
 
 import "./MainLayout.scss";
 
 function MainLayout() {
   return (
-    <div className="main-layout">
-      <div className="sidebar-section">
+    <div className="layout">
+      {/* Left Sidebar */}
+      <aside className="layout__sidebar">
         <Sidebar />
 
-        <div className="progress-wrapper">
+        <div className="layout__progress">
           <ProgressCard />
         </div>
-      </div>
+      </aside>
 
-      <div className="content-section">
+      {/* Right Content */}
+      <main className="layout__content">
         <Outlet />
-      </div>
+      </main>
     </div>
   );
 }

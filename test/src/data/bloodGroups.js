@@ -1,10 +1,10 @@
 export const bloodGroups = [
-  "O+",
   "A+",
-  "B+",
-  "AB+",
-  "O-",
   "A-",
+  "B+",
   "B-",
+  "AB+",
   "AB-",
+  "O+",
+  "O-",
 ];

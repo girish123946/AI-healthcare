@@ -1,5 +1,3 @@
-import { NavLink } from "react-router-dom";
-
 import {
   PersonOutline,
   BadgeOutlined,
@@ -9,64 +7,83 @@ import {
   CheckCircleOutline,
 } from "@mui/icons-material";
 
+import { NavLink } from "react-router-dom";
+
 import "./Sidebar.scss";
 
 const menuItems = [
   {
     title: "Personal Information",
-    path: "/",
     icon: <PersonOutline />,
+    path: "/",
   },
   {
     title: "Additional Information",
-    path: "/additional-info",
     icon: <BadgeOutlined />,
+    path: "/additional-information",
   },
   {
     title: "Medical History",
-    path: "/medical-history",
     icon: <MedicalServicesOutlined />,
+    path: "/medical-history",
   },
   {
     title: "Insurance Information",
-    path: "/insurance-information",
     icon: <ShieldOutlined />,
+    path: "/insurance-information",
   },
   {
     title: "Health Records",
-    path: "/health-records",
     icon: <FolderOutlined />,
+    path: "/health-records",
   },
   {
     title: "Review & Complete",
-    path: "/review-complete",
     icon: <CheckCircleOutline />,
+    path: "/review-complete",
   },
 ];
 
 function Sidebar() {
   return (
     <div className="sidebar">
-      <div className="logo">
-        MediConnect
+
+      <div className="sidebar__logo">
+        <div className="sidebar__logo-icon">+</div>
+
+        <div>
+          <h2>MediConnect</h2>
+          <p>Healthcare Portal</p>
+        </div>
       </div>
 
-      <div className="menu">
+      <div className="sidebar__menu">
         {menuItems.map((item) => (
           <NavLink
             key={item.path}
             to={item.path}
             className={({ isActive }) =>
-              isActive
-                ? "menu-item active"
-                : "menu-item"
+              isActive ? "menu-item active" : "menu-item"
             }
           >
-            {item.icon}
+            <span>{item.icon}</span>
+
             <span>{item.title}</span>
           </NavLink>
         ))}
       </div>
+
+      <div className="sidebar__support">
+        <h4>Need Help?</h4>
+
+        <p>
+          Contact our support team if you need any assistance
+          while completing your profile.
+        </p>
+
+        <button>Contact Support</button>
+      </div>
+
     </div>
   );
 }
